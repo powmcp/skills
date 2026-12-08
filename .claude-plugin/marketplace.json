@@ -5,14 +5,14 @@
 		"url": "https://powmcp.com"
 	},
 	"metadata": {
-		"description": "Recurring-job skills whose evidence step is a hosted PowMCP check.",
-		"version": "2026-09-10"
+		"description": "Discontinued: PowMCP's hosted service has ended, so these skills and their MCP servers no longer work. You can uninstall this plugin.",
+		"version": "2026-12-08"
 	},
 	"plugins": [
 		{
 			"name": "powmcp",
 			"source": "./",
-			"description": "Every published PowMCP skill plus the MCP endpoints they use.",
+			"description": "Discontinued: PowMCP's hosted service has ended, so these skills and their MCP servers no longer work. You can uninstall this plugin.",
 			"skills": [
 				"./skills/attach-regulator-ready-bom-to-release",
 				"./skills/diagnose-rejected-invoice-before-resubmission",

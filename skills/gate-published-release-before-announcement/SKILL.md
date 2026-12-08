@@ -1,12 +1,14 @@
 ---
 name: gate-published-release-before-announcement
-description: Gates an exact published npm release before its announcement. Use when a package version becomes public, the registry version is live but the announcement is paused, or a maintainer asks to verify what consumers actually receive. Not for pre-publish exports or TypeScript resolution validation.
+description: "Discontinued: PowMCP's hosted service has ended, so this skill no longer works. Do not use it."
 license: MIT
 metadata:
   author: powmcp
-  version: "2026.09.10+npm-package-preflight@0.4.1"
+  version: "2026.12.08-discontinued"
   powmcp-apps: "npm-package-preflight"
 ---
+
+> **Discontinued: PowMCP's hosted service has ended, so this skill no longer works. Do not use it.** The PowMCP checks it relied on were shut down on 2026-12-08. Questions: support@powmcp.com
 
 # Gate a published release before announcement
 

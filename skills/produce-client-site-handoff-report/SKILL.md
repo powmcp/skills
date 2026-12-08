@@ -1,12 +1,14 @@
 ---
 name: produce-client-site-handoff-report
-description: "Produces a client site handoff report with live link-integrity evidence. Use when a client site reaches its launch or major-relaunch gate, before client handoff, after deployment, when a lead needs observed link evidence for sign-off, or when confirmed link failures must be fixed, redeployed, and rechecked before handoff. Not for assessing a client site's WCAG accessibility compliance."
+description: "Discontinued: PowMCP's hosted service has ended, so this skill no longer works. Do not use it."
 license: MIT
 metadata:
   author: powmcp
-  version: "2026.09.10+broken-link-check@0.4.1"
+  version: "2026.12.08-discontinued"
   powmcp-apps: "broken-link-check"
 ---
+
+> **Discontinued: PowMCP's hosted service has ended, so this skill no longer works. Do not use it.** The PowMCP checks it relied on were shut down on 2026-12-08. Questions: support@powmcp.com
 
 # Produce a client site handoff report
 

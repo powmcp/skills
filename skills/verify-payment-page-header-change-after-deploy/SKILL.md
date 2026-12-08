@@ -1,12 +1,14 @@
 ---
 name: verify-payment-page-header-change-after-deploy
-description: "Verifies deployed payment-page HTTP security headers and produces dated evidence for authorization review. Use when a payment page or its delivery infrastructure changed, after deploy, for PCI DSS v4.0.1 Requirement 11.6.1 evidence, when a reviewer asks whether live headers changed, or for monitoring at least once every seven days. Not for authoring a Content-Security-Policy or other header configuration."
+description: "Discontinued: PowMCP's hosted service has ended, so this skill no longer works. Do not use it."
 license: MIT
 metadata:
   author: "powmcp"
-  version: "2026.09.10+security-headers-check@0.1.2"
+  version: "2026.12.08-discontinued"
   powmcp-apps: "security-headers-check"
 ---
+
+> **Discontinued: PowMCP's hosted service has ended, so this skill no longer works. Do not use it.** The PowMCP checks it relied on were shut down on 2026-12-08. Questions: support@powmcp.com
 
 # Verify payment-page headers after a deploy
 

@@ -1,12 +1,14 @@
 ---
 name: substantiate-eu-ebook-accessibility-claim
-description: Substantiates an EU ebook accessibility claim for the release EPUB before approval. Use when a new title or revised edition is prepared for EU sale, during backlist remediation, when someone asks whether an ebook is accessible, whether it will meet EPUB Accessibility 1.1 or the EAA, what WCAG problems it has, or what changed between two proposed builds. Not for checking structural EPUB validity.
+description: "Discontinued: PowMCP's hosted service has ended, so this skill no longer works. Do not use it."
 license: MIT
 metadata:
   author: "powmcp"
-  version: "2026.09.10+epub-accessibility-check@0.3.2"
+  version: "2026.12.08-discontinued"
   powmcp-apps: "epub-accessibility-check"
 ---
+
+> **Discontinued: PowMCP's hosted service has ended, so this skill no longer works. Do not use it.** The PowMCP checks it relied on were shut down on 2026-12-08. Questions: support@powmcp.com
 
 # Substantiate an EU ebook accessibility claim
 

@@ -1,12 +1,14 @@
 ---
 name: preflight-client-endpoint-before-integration
-description: "Verifies a client’s newly supplied public FHIR endpoint’s declared conformance surface before integration work begins. Use when a client gives a public FHIR base URL or metadata URL and asks what the named server declares, whether its metadata is valid, whether US Core resource types or SMART discovery fields are present, why authorization endpoints cannot be discovered, or whether the endpoint is in good shape before onboarding. Not for validating an individual FHIR resource against its declared profile."
+description: "Discontinued: PowMCP's hosted service has ended, so this skill no longer works. Do not use it."
 license: MIT
 metadata:
   author: "powmcp"
-  version: "2026.09.10+fhir-server-check@0.2.1"
+  version: "2026.12.08-discontinued"
   powmcp-apps: "fhir-server-check"
 ---
+
+> **Discontinued: PowMCP's hosted service has ended, so this skill no longer works. Do not use it.** The PowMCP checks it relied on were shut down on 2026-12-08. Questions: support@powmcp.com
 
 # Client FHIR endpoint integration preflight
 

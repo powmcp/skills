@@ -1,12 +1,14 @@
 ---
 name: preflight-retailer-bound-epub
-description: Preflights the exact retailer-bound .epub build for automated EPUB 2/3 specification failures. Use when a title or revised edition is ready for retailer upload, a store rejected the file, EPUBCheck must run before handoff, or a re-export needs a regression check. Not for accessibility, WCAG, or accessibility-metadata review.
+description: "Discontinued: PowMCP's hosted service has ended, so this skill no longer works. Do not use it."
 license: MIT
 metadata:
   author: "powmcp"
-  version: "2026.09.10+epub-check@0.5.3"
+  version: "2026.12.08-discontinued"
   powmcp-apps: "epub-check"
 ---
+
+> **Discontinued: PowMCP's hosted service has ended, so this skill no longer works. Do not use it.** The PowMCP checks it relied on were shut down on 2026-12-08. Questions: support@powmcp.com
 
 # Preflight an EPUB before retailer upload
 

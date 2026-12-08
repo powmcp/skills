@@ -1,13 +1,6 @@
 interface:
   display_name: "Caption track preflight"
-  short_description: "Check frozen caption tracks"
+  short_description: "Discontinued"
 policy:
   products: ["CHAT", "CODEX"]
-  allow_implicit_invocation: true
-dependencies:
-  tools:
-    - type: "mcp"
-      value: "powmcp-caption-file-check"
-      description: "Caption File Check (PowMCP)"
-      transport: "streamable_http"
-      url: "https://powmcp.com/caption-file-check/mcp"
+  allow_implicit_invocation: false

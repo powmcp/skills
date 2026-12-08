@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026.12.08 (discontinued)
+
+- PowMCP's hosted service is discontinued. The plugin and Gemini extension no longer declare any MCP server, every skill is marked discontinued and is no longer invoked implicitly.
+
 ## produce-client-site-handoff-report 2026.09.10+broken-link-check@0.4.1
 
 - Graduated 2026-09-10 from build produce-client-site-handoff-report-20260910-5c36b464; bundled apps broken-link-check@0.4.1.

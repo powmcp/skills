@@ -1,12 +1,14 @@
 ---
 name: diagnose-rejected-invoice-before-resubmission
-description: "Diagnoses a rejected e-invoice by reproducing and explaining current EN 16931, Peppol, or bundled CIUS conformance findings before resubmission. Use when a buyer or tax-authority platform rejects an invoice with a business-rule code, an ERP-generated UBL or CII is bounced, or staff ask what must be fixed before retransmission. Not for comparing two unrejected drafts."
+description: "Discontinued: PowMCP's hosted service has ended, so this skill no longer works. Do not use it."
 license: MIT
 metadata:
   author: "powmcp"
-  version: "2026.09.10+einvoice-check@0.1.3"
+  version: "2026.12.08-discontinued"
   powmcp-apps: "einvoice-check"
 ---
+
+> **Discontinued: PowMCP's hosted service has ended, so this skill no longer works. Do not use it.** The PowMCP checks it relied on were shut down on 2026-12-08. Questions: support@powmcp.com
 
 # Diagnose a rejected e-invoice before resubmission
 

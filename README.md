@@ -1,5 +1,7 @@
 # PowMCP Skills
 
+> **Discontinued (2026-12-08):** PowMCP's hosted service has been discontinued. The MCP servers these skills call no longer answer, so the skills no longer work. Version 2026.12.08 of the plugin removes the MCP servers; if you installed it, update or uninstall it (`/plugin`). Questions: support@powmcp.com
+
 Agent Skills for recurring jobs whose evidence step is a hosted PowMCP check. Each skill teaches the whole job: what to gather, which check to run, how to read the result, what it does not prove, and how to hand off. The procedure stands on its own; the PowMCP tool is the verified-evidence step inside it.
 
 ## Install

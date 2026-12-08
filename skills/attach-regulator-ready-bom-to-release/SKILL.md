@@ -1,12 +1,14 @@
 ---
 name: attach-regulator-ready-bom-to-release
-description: Attaches the exact CycloneDX or SPDX SBOM to a software release. Use when a release build is prepared for delivery; an SBOM must be valid, conformant, or ready to deliver; document conformance, PURL syntax, SPDX license identifiers, required fields, detected format, or specification version must be assessed; an EU-market release must apply the BSI TR-03183-2 floor of CycloneDX 1.6 or newer or SPDX 3.0.1 or newer; or two distinct release SBOMs need conformance-drift, finding-drift, component-change, or license-change evidence. Not for generating the SBOM from the release build.
+description: "Discontinued: PowMCP's hosted service has ended, so this skill no longer works. Do not use it."
 license: MIT
 metadata:
   author: powmcp
-  version: "2026.09.10+sbom-preflight@0.4.5"
+  version: "2026.12.08-discontinued"
   powmcp-apps: "sbom-preflight"
 ---
+
+> **Discontinued: PowMCP's hosted service has ended, so this skill no longer works. Do not use it.** The PowMCP checks it relied on were shut down on 2026-12-08. Questions: support@powmcp.com
 
 # Attach a regulator-ready SBOM to every software release
 

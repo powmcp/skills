@@ -1,12 +1,14 @@
 ---
 name: publish-service-change-feed
-description: "Publishes a validated GTFS Schedule update before the old calendar expires. Use when a service change, calendar rollover, stop rename, or route rename requires a new schedule export; when a public GTFS Schedule ZIP needs a Canonical GTFS Validator check for validity, specification problems, or a consumer publish gate; when exactly two public feeds for the same agency need a regression check; or when a static GTFS feed URL must be submitted for US fixed-route NTD reporting. Not for GTFS-Realtime feeds or feed-portal pages, route planning, live vehicle or arrival questions, automated judgments about whether a timetable reflects real service, predictions of a particular consumer's additional acceptance rules, or comparisons between agencies."
+description: "Discontinued: PowMCP's hosted service has ended, so this skill no longer works. Do not use it."
 license: MIT
 metadata:
   author: "powmcp"
-  version: "2026.09.10+gtfs-feed-check@0.2.1"
+  version: "2026.12.08-discontinued"
   powmcp-apps: "gtfs-feed-check"
 ---
+
+> **Discontinued: PowMCP's hosted service has ended, so this skill no longer works. Do not use it.** The PowMCP checks it relied on were shut down on 2026-12-08. Questions: support@powmcp.com
 
 # Publish a service-change feed
 

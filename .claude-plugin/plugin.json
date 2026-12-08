@@ -1,7 +1,7 @@
 {
 	"name": "powmcp",
-	"version": "2026.09.10",
-	"description": "Recurring-job skills whose evidence step is a hosted PowMCP check.",
+	"version": "2026.12.08",
+	"description": "Discontinued: PowMCP's hosted service has ended, so these skills and their MCP servers no longer work. You can uninstall this plugin.",
 	"author": {
 		"name": "PowMCP",
 		"url": "https://powmcp.com"

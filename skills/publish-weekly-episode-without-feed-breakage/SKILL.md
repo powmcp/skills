@@ -1,12 +1,14 @@
 ---
 name: publish-weekly-episode-without-feed-breakage
-description: Keeps this week's podcast episode from breaking distribution. Use when a new episode is published, before directories pull the revised public RSS feed, when a show is not ready, valid, or healthy, when submission failed, when required metadata, artwork, an enclosure, download, seeking, byte-range delivery, codec, duration, or container behavior is in question, or when comparing two public podcast RSS feeds before a hosting migration or as before-and-after evidence. Not for measuring an episode audio master's LUFS loudness, true peak, clipping, or release-wide consistency.
+description: "Discontinued: PowMCP's hosted service has ended, so this skill no longer works. Do not use it."
 license: MIT
 metadata:
   author: "powmcp"
-  version: "2026.09.10+podcast-feed-check@0.2.1"
+  version: "2026.12.08-discontinued"
   powmcp-apps: "podcast-feed-check"
 ---
+
+> **Discontinued: PowMCP's hosted service has ended, so this skill no longer works. Do not use it.** The PowMCP checks it relied on were shut down on 2026-12-08. Questions: support@powmcp.com
 
 # Publish this week's episode without breaking distribution
 

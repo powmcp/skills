@@ -1,12 +1,14 @@
 ---
 name: preflight-caption-track-before-client-handoff
-description: "Preflights each caption track against the destination delivery profile before client handoff. Use when a WebVTT (.vtt), SRT (.srt), or TTML/IMSC (.ttml or .xml) track is frozen for delivery, a client asks whether it is valid, conformant, clean, or ready to deliver, a platform gate needs reading-speed evidence, or the user says before handoff, ready for delivery, or check 20 CPS or 17 CPS. Not for generating, translating, or burning captions into video."
+description: "Discontinued: PowMCP's hosted service has ended, so this skill no longer works. Do not use it."
 license: MIT
 metadata:
   author: "powmcp"
-  version: "2026.09.10+caption-file-check@0.3.2"
+  version: "2026.12.08-discontinued"
   powmcp-apps: "caption-file-check"
 ---
+
+> **Discontinued: PowMCP's hosted service has ended, so this skill no longer works. Do not use it.** The PowMCP checks it relied on were shut down on 2026-12-08. Questions: support@powmcp.com
 
 # Preflight each caption track before client handoff
 
